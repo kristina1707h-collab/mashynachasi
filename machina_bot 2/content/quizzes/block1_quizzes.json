@@ -1,0 +1,441 @@
+[
+ {
+  "block": "1.1",
+  "question": "Обери речення з правильним порядком слів:",
+  "options": [
+   "In Berlin live my friends.",
+   "My friends live in Berlin.",
+   "My friends in Berlin live."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Водій (хто) → двигун (дія) → пасажири (решта)."
+ },
+ {
+  "block": "1.1",
+  "question": "Що вставити? «My parents ___ in a bank.»",
+  "options": [
+   "work",
+   "are work",
+   "— нічого, так правильно"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Без двигуна машина не їде: в англійському реченні завжди є дієслово."
+ },
+ {
+  "block": "1.1",
+  "question": "Куди поставити every day?",
+  "options": [
+   "I every day drink tea.",
+   "I drink tea every day.",
+   "Every day I tea drink."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Every day — пасажир, сідає в кінці (або на самому початку)."
+ },
+ {
+  "block": "1.2",
+  "question": "«Mark ___ in 2057.»",
+  "options": [
+   "live",
+   "lives",
+   "living"
+  ],
+  "correct_option_id": 1,
+  "explanation": "He / she / it — соло-виступ, тому дієслово отримує хвостик -s."
+ },
+ {
+  "block": "1.2",
+  "question": "«My kids ___ pizza.»",
+  "options": [
+   "love",
+   "loves"
+  ],
+  "correct_option_id": 0,
+  "explanation": "My kids = they. Хвостик -s тільки для he / she / it."
+ },
+ {
+  "block": "1.2",
+  "question": "Як буде study для she?",
+  "options": [
+   "studys",
+   "studies",
+   "studyes"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Приголосна + y → ies."
+ },
+ {
+  "block": "1.3",
+  "question": "Знайди правильне заперечення:",
+  "options": [
+   "She doesn't works.",
+   "She don't work.",
+   "She doesn't work."
+  ],
+  "correct_option_id": 2,
+  "explanation": "Одна -s на речення: її забирає помічник does."
+ },
+ {
+  "block": "1.3",
+  "question": "«I ___ meat.»",
+  "options": [
+   "not eat",
+   "don't eat",
+   "doesn't eat"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Для I, you, we, they помічник — do."
+ },
+ {
+  "block": "1.3",
+  "question": "«They ___ Polish.»",
+  "options": [
+   "doesn't speak",
+   "don't speak",
+   "aren't speak"
+  ],
+  "correct_option_id": 1,
+  "explanation": "They → do / don’t."
+ },
+ {
+  "block": "1.4",
+  "question": "Яке питання правильне?",
+  "options": [
+   "Does she works here?",
+   "Does she work here?",
+   "She works here?"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Does уже має -s, тому дієслово — в початковій формі."
+ },
+ {
+  "block": "1.4",
+  "question": "«___ fixes your bike?» — My neighbour.",
+  "options": [
+   "Who does",
+   "Who",
+   "Who do"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Who-VIP: коли питаємо про того, хто робить, помічник не потрібен."
+ },
+ {
+  "block": "1.4",
+  "question": "«Where ___ your sister work?»",
+  "options": [
+   "do",
+   "does",
+   "is"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Your sister = she → does."
+ },
+ {
+  "block": "1.5",
+  "question": "«I ___ Tensa.»",
+  "options": [
+   "is",
+   "are",
+   "am"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Am — вірний друг I. Більше ні з ким не ходить."
+ },
+ {
+  "block": "1.5",
+  "question": "Знайди помилку:",
+  "options": [
+   "I am live in Warsaw.",
+   "I live in Warsaw.",
+   "I am in Warsaw."
+  ],
+  "correct_option_id": 0,
+  "explanation": "To be ревниве: поруч з іншим дієсловом йому не місце."
+ },
+ {
+  "block": "1.5",
+  "question": "Як запитати «Ти зі Львова?»",
+  "options": [
+   "Do you from Lviv?",
+   "Are you from Lviv?",
+   "You are from Lviv?"
+  ],
+  "correct_option_id": 1,
+  "explanation": "З to be питання будуємо без do: просто ставимо are наперед."
+ },
+ {
+  "block": "1.6",
+  "question": "Коли вживаємо Present Simple?",
+  "options": [
+   "Дія відбувається просто зараз",
+   "Регулярні дії і факти",
+   "Дія завершилась учора"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Present Simple — будильник: те, що повторюється, і загальні факти."
+ },
+ {
+  "block": "1.6",
+  "question": "Обери правильне місце для always:",
+  "options": [
+   "She always is late.",
+   "She is always late.",
+   "Always she is late."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Always — перед звичайним дієсловом, але після to be."
+ },
+ {
+  "block": "1.6",
+  "question": "«He ___ to the gym on Mondays.»",
+  "options": [
+   "go",
+   "goes",
+   "is go"
+  ],
+  "correct_option_id": 1,
+  "explanation": "He → -es (go → goes)."
+ },
+ {
+  "block": "1.7",
+  "question": "«Our flight ___ at 6:40 tomorrow.»",
+  "options": [
+   "leaves",
+   "will leaves",
+   "is leave"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Розклади про майбутнє — Present Simple."
+ },
+ {
+  "block": "1.7",
+  "question": "«When I ___ my visa, I’ll book the tickets.»",
+  "options": [
+   "will get",
+   "get",
+   "got"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Після when / if / as soon as — без will."
+ },
+ {
+  "block": "2.1",
+  "question": "Як вимовляється -ed у слові worked?",
+  "options": [
+   "[ɪd]",
+   "[d]",
+   "[t]"
+  ],
+  "correct_option_id": 2,
+  "explanation": "Після глухого k — [t]: «воркт»."
+ },
+ {
+  "block": "2.1",
+  "question": "Past Simple від stop:",
+  "options": [
+   "stoped",
+   "stopped",
+   "stopt"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Короткий наголошений склад — подвоюємо приголосну."
+ },
+ {
+  "block": "2.1",
+  "question": "Past Simple від play:",
+  "options": [
+   "plaied",
+   "played",
+   "plaid"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Голосна + y → просто + ed."
+ },
+ {
+  "block": "2.2",
+  "question": "Past Simple від buy:",
+  "options": [
+   "buyed",
+   "bought",
+   "brought"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Банда -ought: buy → bought. А brought — від bring."
+ },
+ {
+  "block": "2.2",
+  "question": "Past Simple від go:",
+  "options": [
+   "goed",
+   "gone",
+   "went"
+  ],
+  "correct_option_id": 2,
+  "explanation": "V2 — went. Gone — третя форма, знадобиться в Perfect."
+ },
+ {
+  "block": "2.2",
+  "question": "Яке дієслово НЕ змінюється в Past Simple?",
+  "options": [
+   "put",
+   "take",
+   "make"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Банда «не змінююсь»: put, cut, let, cost."
+ },
+ {
+  "block": "2.3",
+  "question": "Знайди правильне речення:",
+  "options": [
+   "I didn't went there.",
+   "I didn't go there.",
+   "I not went there."
+  ],
+  "correct_option_id": 1,
+  "explanation": "Did — квиток у минуле. Одна мітка минулого на речення."
+ },
+ {
+  "block": "2.3",
+  "question": "«We ___ to Poland last year.»",
+  "options": [
+   "move",
+   "moved",
+   "did move"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Ствердження: просто V-ed, без did."
+ },
+ {
+  "block": "2.3",
+  "question": "«She ___ work yesterday.»",
+  "options": [
+   "didn't",
+   "doesn't",
+   "wasn't"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Yesterday — минуле, тому didn’t + V."
+ },
+ {
+  "block": "2.4",
+  "question": "«___ you call her?»",
+  "options": [
+   "Do",
+   "Did",
+   "Were"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Питання в минулому: Did + хто + V."
+ },
+ {
+  "block": "2.4",
+  "question": "«Who ___ the machine?»",
+  "options": [
+   "did break",
+   "broke",
+   "did broke"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Who-VIP: питаємо про того, хто зробив — без did."
+ },
+ {
+  "block": "2.4",
+  "question": "«When did you ___ to Germany?»",
+  "options": [
+   "moved",
+   "move",
+   "moving"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Після did — початкова форма."
+ },
+ {
+  "block": "2.5",
+  "question": "«They ___ at home yesterday.»",
+  "options": [
+   "was",
+   "were",
+   "did"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Were — компанія: you, we, they."
+ },
+ {
+  "block": "2.5",
+  "question": "Як правильно?",
+  "options": [
+   "Did you be tired?",
+   "Were you tired?",
+   "Was you tired?"
+  ],
+  "correct_option_id": 1,
+  "explanation": "To be ревниве й у минулому: жодного did."
+ },
+ {
+  "block": "2.5",
+  "question": "«I ___ ten.»",
+  "options": [
+   "were",
+   "was",
+   "am was"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Was — сам у човні: I, he, she, it."
+ },
+ {
+  "block": "2.6",
+  "question": "«I moved to Poland two years ___.»",
+  "options": [
+   "last",
+   "ago",
+   "before"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Скільки часу тому — ago, після проміжку."
+ },
+ {
+  "block": "2.6",
+  "question": "Коли вживаємо Past Simple?",
+  "options": [
+   "Завершена дія в минулому",
+   "Регулярна дія зараз",
+   "Плани на завтра"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Фотоальбом: завершений момент із «датою»."
+ },
+ {
+  "block": "2.6",
+  "question": "«We met ___ 2021.»",
+  "options": [
+   "at",
+   "in",
+   "on"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Роки, місяці — in."
+ },
+ {
+  "block": "2.7",
+  "question": "«I ___ live in Kyiv» (а тепер ні).",
+  "options": [
+   "use to",
+   "used to",
+   "was used to"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Used to — було колись, але вже ні."
+ },
+ {
+  "block": "2.7",
+  "question": "«Did you ___ play the piano?»",
+  "options": [
+   "used to",
+   "use to",
+   "using to"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Після did — use без d."
+ }
+]

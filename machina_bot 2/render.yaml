@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: machina-chasu-bot
+    runtime: python
+    plan: starter            # free-план засинає — планувальник не спрацює о 10:00
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: PAYMENT_SECRET
+        sync: false
+      - key: DATABASE_URL
+        sync: false          # рядок підключення з Neon
+      - key: PYTHON_VERSION
+        value: 3.12.3

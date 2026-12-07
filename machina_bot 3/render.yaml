@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: machina-chasu-bot
+    runtime: docker
+    plan: starter            # free-план засинає — розклад о 10:00 не спрацює
+    healthCheckPath: /
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: DATABASE_URL
+        sync: false

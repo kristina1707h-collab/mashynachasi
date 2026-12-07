@@ -1,0 +1,112 @@
+[
+ {
+  "block": "Т",
+  "question": "«My brother ___ in Germany.»",
+  "options": [
+   "study",
+   "studies",
+   "studys"
+  ],
+  "correct_option_id": 1,
+  "explanation": "He → -ies."
+ },
+ {
+  "block": "Т",
+  "question": "«___ your parents speak English?»",
+  "options": [
+   "Does",
+   "Do",
+   "Are"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Parents = they → do."
+ },
+ {
+  "block": "Т",
+  "question": "«I ___ tired yesterday.»",
+  "options": [
+   "was",
+   "were",
+   "did"
+  ],
+  "correct_option_id": 0,
+  "explanation": "I → was."
+ },
+ {
+  "block": "Т",
+  "question": "«She ___ come to the party last night.»",
+  "options": [
+   "doesn't",
+   "didn't",
+   "wasn't"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Last night — минуле: didn’t + V."
+ },
+ {
+  "block": "Т",
+  "question": "Знайди помилку:",
+  "options": [
+   "He is a doctor.",
+   "He is works at the hospital.",
+   "He works at the hospital."
+  ],
+  "correct_option_id": 1,
+  "explanation": "To be ревниве."
+ },
+ {
+  "block": "Т",
+  "question": "«Who ___ you yesterday?»",
+  "options": [
+   "did call",
+   "called",
+   "calls"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Who-VIP + минуле."
+ },
+ {
+  "block": "Т",
+  "question": "«We ___ to the cinema every Friday.»",
+  "options": [
+   "go",
+   "went",
+   "goes"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Every Friday — регулярність: Present Simple."
+ },
+ {
+  "block": "Т",
+  "question": "«Where ___ you last summer?»",
+  "options": [
+   "did",
+   "was",
+   "were"
+  ],
+  "correct_option_id": 2,
+  "explanation": "You → were."
+ },
+ {
+  "block": "Т",
+  "question": "«I ___ coffee, but now I love it.»",
+  "options": [
+   "didn't use to like",
+   "didn't used to like",
+   "don't use to like"
+  ],
+  "correct_option_id": 0,
+  "explanation": "Після did — use без d."
+ },
+ {
+  "block": "Т",
+  "question": "«When I ___ home, I’ll call you.»",
+  "options": [
+   "will get",
+   "get",
+   "got"
+  ],
+  "correct_option_id": 1,
+  "explanation": "Після when — без will."
+ }
+]

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: mashyna-chasiv-bot
+    runtime: docker
+    plan: starter            # polling-боту потрібен сервіс, що не засинає
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    numInstances: 1          # НЕ збільшувати: один токен = один polling
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false          # вводиться вручну в Render → Environment
+      - key: DATABASE_URL
+        sync: false          # Internal Database URL вашої PostgreSQL
+      - key: MAIN_ADMIN_IDS
+        value: "2008825228,1140859731"
